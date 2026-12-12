@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\AnatomyExplorer.Metamodel.Source\AnatomyExplorer.Metamodel.Source.csproj" />
+    <ProjectReference Include="..\AnatomyExplorer.Metamodel.Visualization\AnatomyExplorer.Metamodel.Visualization.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

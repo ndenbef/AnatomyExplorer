@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AnatomyExplorer.Metamodel.Source\AnatomyExplorer.Metamodel.Source.csproj" />
+    <ProjectReference Include="..\..\src\AnatomyExplorer.Validation\AnatomyExplorer.Validation.csproj" />
+    <ProjectReference Include="..\..\src\AnatomyExplorer.Dsl\AnatomyExplorer.Dsl.csproj" />
+    <ProjectReference Include="..\..\src\AnatomyExplorer.Metamodel.Visualization\AnatomyExplorer.Metamodel.Visualization.csproj" />
+    <ProjectReference Include="..\..\src\AnatomyExplorer.Transformation.M2M\AnatomyExplorer.Transformation.M2M.csproj" />
+    <ProjectReference Include="..\..\src\AnatomyExplorer.CodeGen.M2T\AnatomyExplorer.CodeGen.M2T.csproj" />
+    <ProjectReference Include="..\..\src\AnatomyExplorer.Cli\AnatomyExplorer.Cli.csproj" />
+  </ItemGroup>
+
+</Project>

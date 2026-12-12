@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\AnatomyExplorer.Metamodel.Source\AnatomyExplorer.Metamodel.Source.csproj" />
+    <ProjectReference Include="..\AnatomyExplorer.Validation\AnatomyExplorer.Validation.csproj" />
+    <ProjectReference Include="..\AnatomyExplorer.Dsl\AnatomyExplorer.Dsl.csproj" />
+    <ProjectReference Include="..\AnatomyExplorer.Metamodel.Visualization\AnatomyExplorer.Metamodel.Visualization.csproj" />
+    <ProjectReference Include="..\AnatomyExplorer.Transformation.M2M\AnatomyExplorer.Transformation.M2M.csproj" />
+    <ProjectReference Include="..\AnatomyExplorer.CodeGen.M2T\AnatomyExplorer.CodeGen.M2T.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
